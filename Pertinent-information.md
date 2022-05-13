@@ -1,0 +1,8 @@
+|SI No|Components or Parts used<br />[Electronics and Mechanical]|Mechanism/Working principle Identified|Links|
+|-----|-----|-----|-----|
+|1|Stepper motors-NEMA 17|A stepper motor is an electric motor whose main feature is that its shaft rotates by performing steps, that is, by moving by a fixed amount of degrees. This feature is obtained thanks to the internal structure of the motor, and allows to know the exact angular position of the shaft by simply counting how may steps have been performed, with no need for a sensor. This feature also makes it fit for a wide range of applications.|https://images.app.goo.gl/dAo2fQQNiNFtTGGo7|
+2|Arduino CNC shield|Arduino CNC shields provide an Arduino microcontroller with the power necessary to drive stepper motors and run all the other functions that contribute to a CNC machine's operation. Depending on the shield, this could include end stops, spindle speed control, and probing.|https://images.app.goo.gl/auueXpYsLRYaVUx89|
+|3|Arduino Uno|    The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller|https://images.app.goo.gl/9mezX2tq2fy3PsCN8| 
+|4|Breadboard|A breadboard, or protoboard, is a construction base for prototyping of electronics. Originally the word referred to a literal bread board, a polished piece of wood used when slicing bread Because the solderless breadboard does not require soldering, it is reusable.|https://images.app.goo.gl/9f9CBRnN7DYGvB1q6|
+
+
