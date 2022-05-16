@@ -1,4 +1,4 @@
-Sl.No|Electronics|Mechanical|mechanism/working principle identified|Links|
+|Sl.No|Electronics|Mechanical|mechanism/working principle identified|Links|
 |-----|-----------|----------|--------------------------------------|------|
 |1|IR sensor|-|The emitter is an IR LED and the detector is an IR photodiode. The IR photodiode is sensitive to the IR light emitted by an IR LED. The photo-diode’s resistance and output voltage change in proportion to the IR light received. This is the underlying working principle of the IR sensor| https://robu.in/ir-sensor-working/#:~:text=IR%20Receiver%20or%20Photodiode&text=The%20emitter%20is%20an%20IR,principle%20of%20the%20IR%20sensor|
 |2|DC power jack|-|The standard dc barrel plug or jack has two conductors, one each for power and ground. Convention is for the center pin to be power and the outer sleeve to be ground, but reversing the connections is acceptable. Some power jack models include a third conductor which forms a switch with the outer sleeve conductor|https://www.cuidevices.com/blog/how-to-select-a-dc-power-connector|
