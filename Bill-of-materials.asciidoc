@@ -1,5 +1,5 @@
-|Sl.no.| Part Name| Material with which the part is made up of| Description about part |Quantity required | Fabrication process if needed|
-|------|----------|-------------------------------------------|------------------------|-----------------|----------------------------|
+|Sl.no|part name|Material with which the part is made up of|description about part|quantity requried|fabrication process if needed|
+|-----|---------|------------------------------------------|----------------------|-----------------|-----------------------------|
 |1|roof mounted base| Foam board| Tough ,high strength (20x20x30)cm|1|none|
 |2|robotic arm| Acrylic sheet|(10x10x10)cm|5|laser cutting ,bending(shaping)|
 |3|Dc geared motor|-| 12V 30 rpm|1|-|
